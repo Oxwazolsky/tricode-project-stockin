@@ -77,11 +77,12 @@ class AppTheme {
       ),
 
       cardTheme: CardThemeData(
-        color: surface,
-        elevation: 0,
-        margin: EdgeInsets.zero,
+        color: Colors.white,
+        elevation: 8, // Naikkan sedikit elevasinya
+        shadowColor: Colors.black.withOpacity(0.08), // Buat bayangannya sangat transparan dan halus
+        margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(24),
+          borderRadius: BorderRadius.circular(20), // Sudut yang lebih membulat (modern)
         ),
       ),
 
